@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - Maisal Futsal Community</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>MAISAL FUTSAL COMMUNITY</h1>
+        <p>Formulir Pendaftaran Anggota Baru</p>
+
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="jadwal.html">Jadwal Kegiatan</a> |
+            <a href="pendaftaran.html">Pendaftaran</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Formulir Pendaftaran</h2>
+
+            <p>
+                Silakan isi formulir berikut
+                untuk bergabung bersama komunitas kami.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Data Pribadi</legend>
+
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama"
+                    name="nama" required><br><br>
+
+                    <label for="tanggal">Tanggal Lahir:</label><br>
+                    <input type="date" id="tanggal"
+                    name="tanggal" required><br><br>
+
+                    <label>Jenis Kelamin:</label><br>
+
+                    <input type="radio" id="laki"
+                    name="gender" value="Laki-laki">
+                    <label for="laki">Laki-laki</label>
+
+                    <input type="radio" id="perempuan"
+                    name="gender" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+
+                    <br><br>
+
+                    <label for="telepon">Nomor Telepon:</label><br>
+                    <input type="tel" id="telepon"
+                    name="telepon" required>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Data Futsal</legend>
+
+                    <label for="posisi">Posisi Bermain:</label><br>
+
+                    <select id="posisi" name="posisi">
+                        <option value="">Pilih posisi</option>
+                        <option value="Kiper">Kiper</option>
+                        <option value="Anchor">Anchor</option>
+                        <option value="Flank">Flank</option>
+                        <option value="Pivot">Pivot</option>
+                    </select>
+
+                    <br><br>
+
+                    <label>Pengalaman Bermain:</label><br>
+
+                    <input type="radio" name="pengalaman"
+                    value="Pemula" id="pemula">
+                    <label for="pemula">Pemula</label>
+
+                    <input type="radio" name="pengalaman"
+                    value="Berpengalaman" id="berpengalaman">
+                    <label for="berpengalaman">
+                        Berpengalaman
+                    </label>
+
+                    <br><br>
+
+                    <input type="checkbox" id="setuju"
+                    name="persetujuan" required>
+
+                    <label for="setuju">
+                        Saya bersedia mengikuti aturan komunitas.
+                    </label>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Daftar Sekarang</button>
+                <button type="reset">Hapus Formulir</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            &copy; 2026 Maisal Futsal Community.
+            Polewali Mandar.
+        </p>
+    </footer>
+
+</body>
+</html>
